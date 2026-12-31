@@ -1,0 +1,114 @@
+{
+  "name": "STM32-Vehicle-Monitor",
+  "owner_uuid": "e9b01d994dc549a389a768c08a295585",
+  "creator_uuid": "e9b01d994dc549a389a768c08a295585",
+  "created_at": "2026-12-09 11:22:33",
+  "updated_at": "2026-12-09 11:22:33",
+  "modifier_uuid": "e9b01d994dc549a389a768c08a295585",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "dfce4372fba513f5",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "8199fc82e73e39ee": {
+        "uuid": "8199fc82e73e39ee",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "3dc1578471cc72b7": {
+        "uuid": "3dc1578471cc72b7",
+        "name": "Schematic1",
+        "board": "8199fc82e73e39ee",
+        "source": "",
+        "version": "1796979889895",
+        "updateTime": 1796979889895
+      }
+    },
+    "sheets": {
+      "a374639c5360f268": {
+        "uuid": "a374639c5360f268",
+        "title": "P1",
+        "schematic_uuid": "3dc1578471cc72b7",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796786556508",
+        "updateTime": 1796786556508
+      },
+      "dfce4372fba513f5": {
+        "uuid": "dfce4372fba513f5",
+        "title": "STM32 接口与人机交互",
+        "schematic_uuid": "3dc1578471cc72b7",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796979889895",
+        "updateTime": 1796979889895
+      },
+      "7916bcc75746d923": {
+        "uuid": "7916bcc75746d923",
+        "title": "电源 12V-5V",
+        "schematic_uuid": "3dc1578471cc72b7",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796979452139",
+        "updateTime": 1796979452139
+      }
+    },
+    "pcbs": {
+      "dd84eec18071ad86": {
+        "uuid": "dd84eec18071ad86",
+        "title": "PCB1",
+        "board": "8199fc82e73e39ee",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796982189019",
+        "updateTime": 1796982189019
+      }
+    },
+    "panels": {
+      "a98e7c0796f8235b": {
+        "uuid": "a98e7c0796f8235b",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "e9b01d994dc549a389a768c08a295585"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "dfce4372fba513f5",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

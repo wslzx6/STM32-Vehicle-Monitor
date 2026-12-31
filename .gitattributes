@@ -1,0 +1,7 @@
+* -text
+*.mp4 binary
+*.jpg binary
+*.hex -diff
+firmware/**/Drivers/** linguist-vendored
+*.epcb2 -diff
+*.esch2 -diff
